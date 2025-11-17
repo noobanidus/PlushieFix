@@ -1,0 +1,25 @@
+modLoader="javafml" 
+loaderVersion="[44,)"
+issueTrackerURL="https://github.com/noobanidus/ponderfix/issues"
+license="https://github.com/noobanidus/ponderfix/blob/1.20.1/LICENSE"
+[[mods]] 
+modId="ponderfix"
+version="${version}"
+displayName="ponder Fix"
+displayURL="https://minecraft.curseforge.com/projects/ponderfix"
+authors="Noobanidus"
+description='''
+Fixes itemstacks randomly gaining empty NBT tags.
+'''
+[[dependencies.PonderFix]]
+    modId="forge" 
+    mandatory=true 
+    versionRange="[47.2.0,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.PonderFix]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,)"
+    ordering="NONE"
+    side="BOTH"
