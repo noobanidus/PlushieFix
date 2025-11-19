@@ -1,23 +1,23 @@
 modLoader="javafml" 
 loaderVersion="[44,)"
-issueTrackerURL="https://github.com/noobanidus/ponderfix/issues"
-license="https://github.com/noobanidus/ponderfix/blob/1.20.1/LICENSE"
+issueTrackerURL="https://github.com/noobanidus/plushiefix/issues"
+license="https://github.com/noobanidus/plushiefix/blob/1.20.1/LICENSE"
 [[mods]] 
-modId="ponderfix"
+modId="plushiefix"
 version="${version}"
-displayName="ponder Fix"
-displayURL="https://minecraft.curseforge.com/projects/ponderfix"
+displayName="plushiefix"
+displayURL="https://minecraft.curseforge.com/projects/plushiefix"
 authors="Noobanidus"
 description='''
-Fixes itemstacks randomly gaining empty NBT tags.
+Fixes Plushie Global Loot Modifier from crashing.
 '''
-[[dependencies.PonderFix]]
+[[dependencies.PlushieFix]]
     modId="forge" 
     mandatory=true 
     versionRange="[47.2.0,)"
     ordering="NONE"
     side="BOTH"
-[[dependencies.PonderFix]]
+[[dependencies.PlushieFix]]
     modId="minecraft"
     mandatory=true
     versionRange="[1.20.1,)"

@@ -1,9 +1,10 @@
 {
   "required": true,
-  "package": "noobanidus.mods.ponderfix.mixins",
+  "package": "noobanidus.mods.plushiefix.mixins",
   "compatibilityLevel": "JAVA_17",
-  "refmap": "ponderfix.refmap.json",
+  "refmap": "plushiefix.refmap.json",
   "mixins": [
+    "MixinVillageLootModifier"
   ],
   "client": [
   ],
